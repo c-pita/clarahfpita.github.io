@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clara Hillgruber Fernandes Pita | Portfolio</title>
+<meta name="description" content="Portfolio of Clara Hillgruber Fernandes Pita, University of Michigan freshman studying Math and Computer Science.">
+<style>
+  :root {
+    --bg: #0e1b14;
+    --card: #162a1f;
+    --line: #2a4a38;
+    --cream: #f4eeda;
+    --muted: #cfc8b0;
+    --accent: #8fd3a2;
+    --forest: #2e6b46;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--cream);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    font-size: 1.05rem;
+  }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; line-height: 1.2; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
+
+  /* Navigation */
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(14, 27, 20, 0.95);
+    border-bottom: 1px solid var(--line);
+  }
+  nav ul {
+    list-style: none; margin: 0 auto; padding: 0.7rem 1rem;
+    max-width: 860px; display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem;
+    justify-content: center;
+  }
+  nav a { text-decoration: none; color: var(--cream); font-size: 0.95rem; }
+  nav a:hover { color: var(--accent); }
+
+  /* Layout */
+  main { max-width: 860px; margin: 0 auto; padding: 0 1.2rem; }
+  section { padding: 3rem 0 1rem; }
+  h2 {
+    font-size: 1.8rem; color: var(--accent); margin: 0 0 1.2rem;
+    padding-bottom: 0.4rem; border-bottom: 2px solid var(--forest);
+  }
+
+  /* Hero */
+  .hero {
+    display: flex; flex-wrap: wrap; align-items: center;
+    gap: 2rem; padding: 3.5rem 0 1rem; justify-content: center; text-align: center;
+  }
+  .avatar {
+    width: 170px; height: 170px; border-radius: 50%;
+    border: 3px solid var(--accent); background: var(--forest);
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, serif; font-size: 3.2rem; color: var(--cream);
+    object-fit: cover; flex-shrink: 0;
+  }
+  .hero-text { flex: 1 1 280px; }
+  .hero h1 { font-size: clamp(1.9rem, 6vw, 2.8rem); margin: 0 0 0.5rem; }
+  .tagline { color: var(--muted); margin: 0 0 0.3rem; }
+  .goals { color: var(--accent); margin: 0; }
+
+  /* Cards */
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 10px; padding: 1.2rem 1.3rem; margin-bottom: 1rem;
+  }
+  .card h3 { margin: 0; font-size: 1.25rem; }
+  .meta { color: var(--muted); font-size: 0.95rem; margin: 0.2rem 0 0.7rem; }
+  .card ul { margin: 0; padding-left: 1.2rem; }
+  .card li { margin-bottom: 0.4rem; }
+  .card p { margin: 0 0 0.6rem; }
+  .card p:last-child { margin-bottom: 0; }
+  .label { color: var(--accent); font-weight: 600; }
+
+  /* Skills */
+  .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
+  .skills-grid h3 { color: var(--accent); font-size: 1.1rem; margin: 0 0 0.5rem; }
+  .skills-grid ul { list-style: none; padding: 0; margin: 0; }
+  .skills-grid li { padding: 0.15rem 0; }
+
+  /* Contact */
+  .contact-links { list-style: none; padding: 0; margin: 0; }
+  .contact-links li { margin-bottom: 0.5rem; }
+
+  footer {
+    text-align: center; color: var(--muted); font-size: 0.9rem;
+    padding: 2.5rem 1rem; margin-top: 2rem; border-top: 1px solid var(--line);
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main navigation">
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <!-- Introduction -->
+  <header class="hero">
+    <!-- HEADSHOT: when you upload your photo to GitHub (named headshot.jpg),
+         delete the next line and remove the two comment markers around the <img> line below it. -->
+    <div class="avatar" role="img" aria-label="Initials C P">CP</div>
+    <!-- <img class="avatar" src="headshot.jpg" alt="Headshot of Clara Hillgruber Fernandes Pita"> -->
+    <div class="hero-text">
+      <h1>Clara Hillgruber Fernandes Pita</h1>
+      <p class="tagline">Freshman at the University of Michigan studying Math &amp; Computer Science</p>
+      <p class="goals">Interested in quantitative trading and cybersecurity</p>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About</h2>
+    <p>Hello! I'm originally from São Paulo, Brasil, but I grew up in Connecticut. I have two older sisters who act as my buttresses and a younger brother who challenges me.</p>
+    <p>I've loved games and puzzles my whole life. Whenever I visit my family in Brasil, my cousins and I set up competitions for a Brazilian card game called Crapo. My competitive streak shows up in almost everything I do, including my short-lived career as a varsity swimmer in high school, where I specialized in the 100 m backstroke. I'm still swimming with the UM club swim team.</p>
+    <p>In my free time I love working with animals, especially exotic ones. My dream is to someday open an animal shelter that rehouses and rehabilitates reptiles and mammals. Professionally, I want a career where I use math every day, because I can't imagine my life without it.</p>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <h2>Experience &amp; Leadership</h2>
+
+    <article class="card">
+      <h3>Analyst</h3>
+      <p class="meta">Michigan Data Consulting · Sept. 2026 – present</p>
+      <ul>
+        <li>Assisted Alterea with the development of their educational video game, Agents of Influence (AOI), working with 4 other consultants.</li>
+        <li>Built a competitor analysis comparing AOI with 10+ market competitors and made marketing and design recommendations.</li>
+        <li>Created a final presentation on possible improvements, such as the game interface, to help Alterea reach a wider market.</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <h3>Research Assistant</h3>
+      <p class="meta">University of New Haven · May 2026 – June 2026</p>
+      <ul>
+        <li>Led research on designing a more sustainable jet engine for fighter jets with Dr. Saion Sinha, a UNH electrical engineer.</li>
+        <li>Read over 70 research papers and resources and took notes on the key information.</li>
+        <li>Presented weekly overviews and summaries to Dr. Sinha, and proposed ideas to improve sustainability, mainly switching to biofuel and adopting a dual turbofan engine design.</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <h3>Assistant Manager</h3>
+      <p class="meta">Bridge Street Wienery (hot dog restaurant) · June 2024 – August 2026</p>
+      <ul>
+        <li>Helped managers hire new employees, then trained 5+ new workers.</li>
+        <li>Handled opening and closing duties, including managing money and the safe.</li>
+        <li>Worked with a POS system.</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <h3>Coach</h3>
+      <p class="meta">Eastern Middle School Science Team · Sept. 2024 – June 2026</p>
+      <ul>
+        <li>Coached 15+ middle school students for the state-wide Science Bowl, designing lesson plans and building games into practices.</li>
+        <li>The team outperformed 2 local private schools and improved on the previous year's performance.</li>
+        <li>Moderated and kept score in 10+ official matches, plus weekly scrimmages, choosing questions at the right skill level and acting as the referee.</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <h3>Statistician</h3>
+      <p class="meta">High School Science Team · Sept. 2023 – June 2026</p>
+      <ul>
+        <li>Competed at MIT's 2023 Science Bowl as C-Team Captain against teams from around the country, answering STEM trivia with a specialization in math and physics.</li>
+        <li>Recorded statistics for 25+ team members to track progress toward national competitions.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects &amp; Highlights</h2>
+
+    <article class="card">
+      <h3>Poker Bot</h3>
+      <p class="meta">Role: Quantitative Trader · In progress</p>
+      <p><span class="label">The question:</span> Which moves should be made in a game of poker to maximize profits?</p>
+      <p><span class="label">What I did:</span> Assembled a poker bot that plays Kuhn, Leduc, and Texas Hold 'Em. The interface is programmed in Python and C++.</p>
+      <p><span class="label">Outcome:</span> The final deliverable will be a GitHub repository.</p>
+    </article>
+
+    <article class="card">
+      <h3>American Rocketry Challenge 2025 &amp; 2026</h3>
+      <p class="meta">Role: Team Captain</p>
+      <p><span class="label">The challenge:</span> Design and launch a model rocket that protects a payload of two eggs.</p>
+      <p><span class="label">What I did:</span> Designed and launched two model rockets using RocketLab, TinkerCad, and Fusion 360. As captain, I delegated tasks to the heads of the project teams.</p>
+      <p><span class="label">Outcome:</span> The rockets flew 700+ ft and protected both eggs.</p>
+    </article>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="card">
+        <h3>Tools</h3>
+        <ul>
+          <li>Fusion 360</li>
+          <li>TinkerCad</li>
+          <li>SketchUp</li>
+          <li>RocketLab</li>
+          <li>GitHub</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Programming</h3>
+        <ul>
+          <li>HTML</li>
+          <li>Java</li>
+          <li>JavaScript</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Languages</h3>
+        <ul>
+          <li>Brazilian Portuguese</li>
+          <li>Spanish</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>I'd love to hear from you. Reach out by email or on LinkedIn.</p>
+    <ul class="contact-links">
+      <li>Email: <a href="mailto:clarapit@umich.edu">clarapit@umich.edu</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/clara-hillgruber-fernandes-pita-9332a5434/" target="_blank" rel="noopener">Clara Hillgruber Fernandes Pita</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Clara Hillgruber Fernandes Pita</p>
+</footer>
+
+</body>
+</html>
